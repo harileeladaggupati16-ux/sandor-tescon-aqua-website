@@ -237,85 +237,21 @@
     </div>
 </section>
 
+
 <!-- FOOTER LOAD -->
 <div id="footer-container"></div>
 
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
 <!-- Common Navbar and Footer -->
 <script src="/Assets/JS/include.js"></script>
 
-
-const contactForm = document.getElementById('contactForm');
-
-contactForm.addEventListener('submit', async function (e) {
-
-    e.preventDefault();
-
-    const submitBtn = contactForm.querySelector(
-        'button[type="submit"]'
-    );
-
-    const responseBox = document.getElementById('formResponse');
-
-    // Disable button while submitting
-    submitBtn.disabled = true;
-    submitBtn.innerHTML = 'Submitting...';
-
-    responseBox.innerHTML = '';
-
-    // Collect form data
-    const formData = new FormData(contactForm);
-
-    const enquiryData = Object.fromEntries(formData.entries());
-
-    try {
-
-        const response = await fetch('/api/contact', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify(enquiryData)
-        });
-
-        const result = await response.json();
-
-        if (!response.ok) {
-            throw new Error(result.message || 'Submission failed.');
-        }
-
-        responseBox.innerHTML = `
-            <div class="alert alert-success">
-                <i class="bi bi-check-circle me-2"></i>
-                ${result.message}
-            </div>
-        `;
-
-        contactForm.reset();
-
-    } catch (error) {
-
-        responseBox.innerHTML = `
-            <div class="alert alert-danger">
-                <i class="bi bi-exclamation-circle me-2"></i>
-                ${error.message || 'Something went wrong. Please try again.'}
-            </div>
-        `;
-
-    } finally {
-
-        submitBtn.disabled = false;
-
-        submitBtn.innerHTML = `
-            <i class="bi bi-send me-2"></i>
-            Submit Enquiry
-        `;
-
-    }
-
-});
+<!-- Custom JavaScript -->
+<script src="/Assets/JS/script.js"></script>
 
 </body>
 </html>

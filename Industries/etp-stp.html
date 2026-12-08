@@ -1,0 +1,1253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ETP & STP Plants | Sandor Tescon Aqua</title>
+
+    <meta name="description" content="Sandor Tescon Aqua provides advanced Effluent Treatment Plants (ETP) and Sewage Treatment Plants (STP) for industrial and domestic wastewater treatment, recycling and reuse.">
+    <meta name="keywords" content="ETP plant, STP plant, effluent treatment plant, sewage treatment plant, industrial wastewater treatment, sewage water treatment, wastewater recycling, Sandor Tescon Aqua">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://www.yourdomain.com/Applications/etp-stp.html">
+    <link rel="icon" href="../Assets/Images/favicon.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../Assets/CSS/style.css">
+
+    <!-- Custom CSS -->
+    <style>
+    :root{
+        --primary:#007f9b;
+        --primary-dark:#063b52;
+        --secondary:#00a6b8;
+        --dark:#102f40;
+        --text:#5d6d76;
+        --light:#f4f9fb;
+        --border:#e3edf1;
+    }
+
+    body{
+        font-family:"Inter", sans-serif;
+        color:var(--text);
+    }
+
+    /* HERO SECTION */
+    .page-hero{
+        position:relative;
+        min-height:560px;
+        display:flex;
+        align-items:center;
+        overflow:hidden;
+        background:linear-gradient(110deg, #032a3b, #007f9b);
+    }
+
+    .page-hero::before{
+        content:"";
+        position:absolute;
+        width:500px;
+        height:500px;
+        border-radius:50%;
+        background:rgba(0,188,212,.12);
+        top:-220px;
+        right:-100px;
+    }
+
+    .page-hero .container{
+        position:relative;
+        z-index:2;
+    }
+
+    .page-hero-content{
+        padding:80px 0;
+        color:#fff;
+    }
+
+    .hero-label{
+        display:inline-flex;
+        align-items:center;
+        gap:9px;
+        padding:9px 16px;
+        border:1px solid rgba(255,255,255,.22);
+        border-radius:50px;
+        background:rgba(255,255,255,.08);
+        color:#d8f9ff;
+        font-size:12px;
+        font-weight:700;
+        letter-spacing:2px;
+        margin-bottom:24px;
+    }
+
+    .page-hero-content h1{
+        font-family:"Poppins", sans-serif;
+        font-size:clamp(40px,6vw,65px);
+        font-weight:700;
+        line-height:1.15;
+        margin-bottom:25px;
+        color:#fff;
+    }
+
+    .page-hero-content h1 span{
+        color:#70e7f2;
+    }
+
+    .page-hero-content p{
+        max-width:650px;
+        font-size:17px;
+        line-height:1.8;
+        color:rgba(255,255,255,.84);
+        margin-bottom:32px;
+    }
+
+    .hero-buttons{
+        display:flex;
+        flex-wrap:wrap;
+        gap:14px;
+    }
+
+    .hero-btn-primary,
+    .hero-btn-outline{
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        gap:10px;
+        padding:14px 24px;
+        border-radius:10px;
+        font-weight:600;
+        text-decoration:none;
+        transition:.3s;
+    }
+
+    .hero-btn-primary{
+        background:#fff;
+        color:var(--primary-dark);
+    }
+
+    .hero-btn-outline{
+        color:#fff;
+        border:1px solid rgba(255,255,255,.4);
+    }
+
+    .hero-btn-primary:hover,
+    .hero-btn-outline:hover{
+        transform:translateY(-3px);
+    }
+
+    .hero-btn-outline:hover{
+        background:rgba(255,255,255,.14);
+        color:#fff;
+    }
+
+    .page-hero-image{
+        text-align:center;
+    }
+
+    .page-hero-image img{
+        width:100%;
+        max-width:550px;
+        max-height:460px;
+        object-fit:cover;
+        border-radius:20px;
+        box-shadow:0 20px 50px rgba(0,0,0,.18);
+    }
+
+    /* COMMON SECTIONS */
+    .section-space{
+        padding:95px 0;
+    }
+
+    .section-label{
+        display:inline-block;
+        color:var(--primary);
+        font-size:12px;
+        font-weight:700;
+        letter-spacing:2px;
+        margin-bottom:14px;
+    }
+
+    .section-title{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:clamp(30px,4vw,44px);
+        font-weight:700;
+        line-height:1.2;
+        margin-bottom:20px;
+    }
+
+    .section-text{
+        font-size:16px;
+        line-height:1.9;
+        color:var(--text);
+    }
+
+    /* INTRODUCTION */
+    .intro-card{
+        background:linear-gradient(145deg,#fff,#f6fbfc);
+        border:1px solid var(--border);
+        border-radius:24px;
+        padding:38px;
+        height:100%;
+        transition:.3s;
+    }
+
+    .intro-card:hover{
+        transform:translateY(-6px);
+        box-shadow:0 20px 50px rgba(0,70,90,.09);
+    }
+
+    .intro-icon,
+    .application-icon,
+    .solution-icon{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        background:#eaf8fa;
+        color:var(--primary);
+        border-radius:17px;
+        margin-bottom:22px;
+    }
+
+    .intro-icon{
+        width:68px;
+        height:68px;
+        font-size:30px;
+    }
+
+    .intro-card h4{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:22px;
+        font-weight:600;
+        margin-bottom:15px;
+    }
+
+    .intro-card p{
+        line-height:1.85;
+    }
+
+    /* APPLICATIONS */
+    .applications-section{
+        background:var(--light);
+    }
+
+    .application-card{
+        height:100%;
+        padding:32px;
+        background:#fff;
+        border:1px solid var(--border);
+        border-radius:22px;
+        transition:.35s;
+        position:relative;
+        overflow:hidden;
+    }
+
+    .application-card::before{
+        content:"";
+        position:absolute;
+        height:3px;
+        width:100%;
+        left:0;
+        top:0;
+        background:linear-gradient(90deg,var(--primary),var(--secondary));
+        transform:scaleX(0);
+        transform-origin:left;
+        transition:.35s;
+    }
+
+    .application-card:hover::before{
+        transform:scaleX(1);
+    }
+
+    .application-card:hover,
+    .solution-card:hover{
+        transform:translateY(-7px);
+        border-color:#b8dfe7;
+        box-shadow:0 18px 45px rgba(13,72,91,.10);
+    }
+
+    .application-icon{
+        width:62px;
+        height:62px;
+        font-size:27px;
+        transition:.3s;
+    }
+
+    .application-card:hover .application-icon{
+        background:var(--primary);
+        color:#fff;
+    }
+
+    .application-card h4,
+    .solution-card h4{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:20px;
+        font-weight:600;
+        margin-bottom:13px;
+    }
+
+    .application-card p,
+    .solution-card p{
+        font-size:15px;
+        line-height:1.8;
+        margin:0;
+    }
+
+    /* SOLUTIONS */
+    .solution-card{
+        height:100%;
+        padding:30px;
+        background:#fff;
+        border:1px solid var(--border);
+        border-radius:22px;
+        transition:.35s;
+    }
+
+    .solution-icon{
+        width:58px;
+        height:58px;
+        font-size:25px;
+    }
+
+    /* REQUIREMENT LIST */
+    .requirement-list{
+        list-style:none;
+        padding:0;
+        margin:0;
+    }
+
+    .requirement-list li{
+        display:flex;
+        align-items:flex-start;
+        gap:14px;
+        padding:14px 0;
+        border-bottom:1px solid #edf2f4;
+        line-height:1.7;
+    }
+
+    .requirement-list li:last-child{
+        border:none;
+    }
+
+    .requirement-list i{
+        color:var(--primary);
+        font-size:17px;
+        margin-top:3px;
+    }
+
+    /* PROCESS */
+    .process-card{
+        text-align:center;
+        padding:25px 20px;
+        height:100%;
+    }
+
+    .process-number{
+        width:64px;
+        height:64px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        margin:0 auto 23px;
+        border-radius:50%;
+        background:linear-gradient(135deg,var(--primary),var(--secondary));
+        color:#fff;
+        font-size:18px;
+        font-weight:700;
+    }
+
+    .process-card h5{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:18px;
+        font-weight:600;
+        margin-bottom:10px;
+    }
+
+    .process-card p{
+        max-width:260px;
+        margin:auto;
+        font-size:14px;
+        line-height:1.75;
+    }
+
+    /* CTA */
+    .water-cta{
+        padding:75px 45px;
+        border-radius:28px;
+        text-align:center;
+        color:#fff;
+        background:
+            radial-gradient(circle at 90% 10%,rgba(76,224,239,.20),transparent 30%),
+            linear-gradient(135deg,#06384f,#007f9b);
+    }
+
+    .water-cta h2{
+        font-family:"Poppins", sans-serif;
+        font-size:clamp(30px,4vw,44px);
+        font-weight:700;
+        margin-bottom:16px;
+        color:#fff;
+    }
+
+    .water-cta p{
+        max-width:700px;
+        margin:0 auto 30px;
+        color:rgba(255,255,255,.84);
+        line-height:1.8;
+    }
+
+    .water-cta .btn{
+        padding:14px 28px;
+        border-radius:10px;
+        background:#fff;
+        color:var(--primary-dark);
+        font-weight:600;
+        transition:.3s;
+    }
+
+    .water-cta .btn:hover{
+        transform:translateY(-3px);
+        background:#e9fbff;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:991px){
+
+        .page-hero{
+            min-height:500px;
+            padding:40px 0;
+        }
+
+        .page-hero-image{
+            margin-top:15px;
+        }
+
+        .section-space{
+            padding:75px 0;
+        }
+    
+    }
+
+    @media(max-width:767px){
+
+        .page-hero{
+            text-align:center;
+        }
+
+        .page-hero-content{
+            padding:55px 10px;
+        }
+
+        .page-hero-content h1{
+            font-size:39px;
+        }
+
+        .page-hero-content p{
+            font-size:15px;
+        }
+
+        .hero-buttons{
+            justify-content:center;
+        }
+
+        .hero-btn-primary,
+        .hero-btn-outline{
+            width:100%;
+            max-width:280px;
+        }
+
+        .section-space{
+            padding:60px 0;
+        }
+
+        .intro-card,
+        .application-card,
+        .solution-card{
+            padding:25px;
+        }
+
+        .water-cta{
+            padding:50px 24px;
+        }
+    
+    }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar-container"></div>
+
+<!-- HERO SECTION -->
+<section class="page-hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <div class="page-hero-content">
+                    <span class="hero-label"><i class="bi bi-water"></i>WASTEWATER TREATMENT SOLUTIONS</span>
+
+                    <h1>Advanced ETP & STP<span>Water Treatment Plants</span></h1>
+                    <p>
+                        Reliable industrial effluent and sewage
+                        treatment solutions designed to treat
+                        wastewater, reduce pollution and support
+                        water recycling and sustainable reuse
+                        across industrial and domestic applications.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="../contact.html"
+                           class="hero-btn-primary">
+                            Get a Quote
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#applications" class="hero-btn-outline">Explore Applications</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="page-hero-image">
+                    <img src="../Assets/Images/etp-stp-plant.jpg"
+                        alt="Industrial ETP and STP wastewater treatment plant"
+                        class="img-fluid"
+                        onerror="this.style.display='none';">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section-space">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <span class="section-label">WASTEWATER MANAGEMENT</span>
+
+                <h2 class="section-title">Efficient Wastewater Treatment for a Sustainable Future</h2>
+                <p class="section-text">
+                    Wastewater generated from industries,
+                    commercial establishments, residential
+                    communities and institutions requires
+                    appropriate treatment before discharge
+                    or reuse.
+                </p>
+
+                <p class="section-text">
+                    Effluent Treatment Plants (ETP) are designed
+                    to treat industrial wastewater containing
+                    organic matter, suspended solids, chemicals
+                    and other process-related contaminants.
+                </p>
+
+                <p class="section-text">
+                    Sewage Treatment Plants (STP) treat domestic
+                    wastewater generated from residential,
+                    commercial and institutional buildings
+                    through physical, biological and disinfection
+                    processes.
+                </p>
+
+                <p class="section-text">
+                    Sandor Tescon Aqua offers customized ETP
+                    and STP solutions based on wastewater
+                    characteristics, treatment capacity,
+                    discharge requirements and reuse objectives.
+                </p>
+            </div>
+
+            <div class="col-lg-5">
+                <d iv class="intro-card">
+                    <div class="intro-icon">
+                        <i class="bi bi-recycle"></i>
+                    </div>
+
+                    <h4>Integrated Wastewater Solutions</h4>
+                    <p>
+                        Combining preliminary treatment,
+                        primary treatment, biological processes,
+                        filtration and disinfection to support
+                        effective wastewater management
+                        and water reuse.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ETP & STP APPLICATIONS -->
+<section class="section-space applications-section" id="applications">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">OUR APPLICATIONS</span>
+
+            <h2 class="section-title">ETP & STP Treatment Applications</h2>
+            <p class="section-text mx-auto" style="max-width:760px;">
+                Customized wastewater treatment systems
+                for industrial, residential, commercial
+                and institutional requirements.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-buildings"></i>
+                    </div>
+
+                    <h4>Industrial ETP Plants</h4>
+                    <p>
+                        Treatment of industrial wastewater
+                        generated from manufacturing,
+                        processing and production facilities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-house-check"></i>
+                    </div>
+
+                    <h4>Residential STP Plants</h4>
+                    <p>
+                        Sewage treatment systems for
+                        apartments, gated communities
+                        and residential townships.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-hospital"></i>
+                    </div>
+
+                    <h4>Hospital Wastewater Treatment</h4>
+                    <p>
+                        Specialized wastewater treatment
+                        solutions for hospitals and
+                        healthcare establishments.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-shop"></i>
+                    </div>
+
+                    <h4>Commercial STP Plants</h4>
+                    <p>
+                        Sewage treatment solutions
+                        for hotels, shopping malls,
+                        offices and commercial buildings.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-cup-hot"></i>
+                    </div>
+
+                    <h4>Food & Beverage Industries</h4>
+                    <p>
+                        Treatment of wastewater from
+                        food processing, beverage
+                        manufacturing and packaging units.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-mortarboard"></i>
+                    </div>
+
+                    <h4>Educational Institutions</h4>
+                    <p>
+                        Sewage treatment plants for
+                        schools, colleges, universities
+                        and educational campuses.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ETP AND STP DIFFERENCE -->
+<section class="section-space">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">TREATMENT SYSTEMS</span>
+            <h2 class="section-title">Understanding ETP & STP Plants</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-factory"></i>
+                    </div>
+
+                    <h4>Effluent Treatment Plant (ETP)</h4>
+                    <p class="mb-3">
+                        An ETP is designed to treat industrial
+                        effluent generated during manufacturing
+                        and industrial processing operations.
+                    </p>
+
+                    <ul class="requirement-list">
+                        <li><i class="bi bi-check-circle-fill"></i>Industrial wastewater treatment</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Chemical and physical treatment</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Biological treatment where suitable</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Sludge separation and management</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Treated effluent recycling and reuse</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-house-gear"></i>
+                    </div>
+
+                    <h4>Sewage Treatment Plant (STP)</h4>
+                    <p class="mb-3">
+                        An STP is designed to treat domestic
+                        sewage generated from residential,
+                        commercial and institutional facilities.
+                    </p>
+
+                    <ul class="requirement-list">
+                        <li><i class="bi bi-check-circle-fill"></i>Domestic sewage treatment</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Organic matter removal</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Biological wastewater treatment</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Filtration and disinfection</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Reuse for suitable non-potable purposes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WASTEWATER CHALLENGES -->
+<section class="section-space applications-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="section-label">WASTEWATER MANAGEMENT</span>
+
+                <h2 class="section-title">Addressing Major Wastewater Treatment Challenges</h2>
+                <p class="section-text">
+                    Effective wastewater treatment begins
+                    with understanding the characteristics
+                    of the wastewater and selecting the
+                    appropriate treatment technologies.
+                </p>
+
+                <ul class="requirement-list mt-4">
+                    <li><i class="bi bi-check-circle-fill"></i><span>High organic loading and BOD levels</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Chemical oxygen demand (COD)</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Suspended solids and turbidity</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Oil, grease and industrial contaminants</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Excess nutrients and ammonia</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Pathogens and microbiological contamination</span></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="row g-4">
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-droplet-half"></i>
+                            </div>
+
+                            <h4>Water Quality</h4>
+                            <p>
+                                Monitoring important wastewater
+                                parameters to determine
+                                suitable treatment requirements.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-filter"></i>
+                            </div>
+
+                            <h4>Solid Separation</h4>
+                            <p>
+                                Removal of suspended solids,
+                                floating materials and
+                                settleable particles.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-recycle"></i>
+                            </div>
+
+                            <h4>Organic Removal</h4>
+                            <p>
+                                Biological treatment for
+                                reducing biodegradable
+                                organic pollutants.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
+
+                            <h4>Disinfection</h4>
+                            <p>
+                                Appropriate disinfection
+                                systems for treated water
+                                reuse and other applications.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TREATMENT TECHNOLOGIES -->
+<section class="section-space">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">OUR TREATMENT TECHNOLOGIES</span>
+
+            <h2 class="section-title">Advanced ETP & STP Treatment Solutions</h2>
+            <p class="section-text mx-auto" style="max-width:760px;">
+                Different treatment technologies are
+                integrated according to wastewater
+                characteristics, treatment capacity
+                and final water quality requirements.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-funnel"></i>
+                    </div>
+
+                    <h4>Preliminary Treatment</h4>
+                    <p>
+                        Screening, grit removal and
+                        equalization to remove coarse
+                        materials and stabilize wastewater flow.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-layers"></i>
+                    </div>
+
+                    <h4>Primary Treatment</h4>
+                    <p>
+                        Sedimentation and suitable
+                        physico-chemical processes
+                        for suspended solids removal.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-moisture"></i>
+                    </div>
+
+                    <h4>Biological Treatment</h4>
+                    <p>
+                        Biological treatment systems
+                        for reducing biodegradable
+                        organic matter in wastewater.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-arrow-repeat"></i>
+                    </div>
+
+                    <h4>MBBR Technology</h4>
+                    <p>
+                        Moving Bed Biofilm Reactor
+                        technology for biological
+                        wastewater treatment applications.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-water"></i>
+                    </div>
+
+                    <h4>MBR Technology</h4>
+                    <p>
+                        Membrane Bioreactor technology
+                        combining biological treatment
+                        with membrane filtration.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-filter-circle"></i>
+                    </div>
+
+                    <h4>Pressure Sand Filter</h4>
+                    <p>
+                        Filtration systems for reducing
+                        suspended particles and improving
+                        treated water clarity.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-circle-half"></i>
+                    </div>
+
+                    <h4>Activated Carbon Filter</h4>
+                    <p>
+                        Activated carbon treatment
+                        for reducing selected dissolved
+                        organic compounds, colour and odour.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-lightning-charge"></i>
+                    </div>
+
+                    <h4>UV & Ozone Disinfection</h4>
+                    <p>
+                        Suitable UV and ozone treatment
+                        technologies for disinfection
+                        and selected water treatment needs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-droplet"></i>
+                    </div>
+
+                    <h4>Sludge Management</h4>
+                    <p>
+                        Sludge thickening, dewatering
+                        and appropriate handling
+                        for wastewater treatment plants.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TREATMENT PROCESS -->
+<section class="section-space applications-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">TREATMENT PROCESS</span>
+
+            <h2 class="section-title">How ETP & STP Plants Work</h2>
+            <p class="section-text mx-auto" style="max-width:760px;">
+                A systematic treatment process helps
+                convert wastewater into treated water
+                suitable for compliant discharge or
+                designated reuse applications.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">01</div>
+
+                    <h5>Wastewater Collection</h5>
+                    <p>
+                        Collection of industrial effluent
+                        or domestic sewage through
+                        suitable piping and pumping systems.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">02</div>
+
+                    <h5>Screening & Equalization</h5>
+                    <p>
+                        Removal of coarse materials
+                        and equalization of wastewater
+                        flow and characteristics.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">03</div>
+
+                    <h5>Primary Treatment</h5>
+                    <p>
+                        Removal of settleable solids
+                        and suitable physical or
+                        chemical treatment processes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">04</div>
+
+                    <h5>Biological Treatment</h5>
+                    <p>
+                        Biological processes to
+                        reduce biodegradable organic
+                        pollutants in wastewater.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">05</div>
+
+                    <h5>Secondary Clarification</h5>
+                    <p>
+                        Separation of biological
+                        sludge from treated wastewater
+                        through clarification.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">06</div>
+
+                    <h5>Tertiary Treatment</h5>
+                    <p>
+                        Filtration and additional
+                        treatment to achieve the
+                        required treated water quality.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">07</div>
+
+                    <h5>Disinfection</h5>
+                    <p>
+                        Suitable UV, ozone or other
+                        disinfection methods based
+                        on the final application.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="process-card">
+                    <div class="process-number">08</div>
+
+                    <h5>Reuse & Discharge</h5>
+                    <p>
+                        Treated water is directed
+                        for suitable reuse or
+                        compliant discharge.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section-space">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">KEY BENEFITS</span>
+            <h2 class="section-title">Benefits of ETP & STP Treatment Plants</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-droplet-half"></i>
+                    </div>
+
+                    <h4>Water Recycling</h4>
+                    <p>
+                        Supports wastewater recycling
+                        and reuse for suitable
+                        non-potable applications.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h4>Pollution Control</h4>
+                    <p>
+                        Helps reduce wastewater
+                        pollutants before discharge
+                        or reuse.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-tree"></i>
+                    </div>
+
+                    <h4>Environmental Protection</h4>
+                    <p>
+                        Supports protection of
+                        water resources and
+                        surrounding ecosystems.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-currency-rupee"></i>
+                    </div>
+
+                    <h4>Resource Conservation</h4>
+                    <p>
+                        Reduces dependence on
+                        fresh water through
+                        appropriate treated water reuse.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-gear-wide-connected"></i>
+                    </div>
+
+                    <h4>Customized Engineering</h4>
+                    <p>
+                        Treatment systems designed
+                        according to site conditions
+                        and wastewater characteristics.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-clipboard-check"></i>
+                    </div>
+
+                    <h4>Regulatory Compliance Support</h4>
+                    <p>
+                        Supports meeting applicable
+                        wastewater treatment and
+                        discharge quality requirements.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="section-space">
+    <div class="container">
+        <div class="water-cta">
+            <h2>Looking for ETP & STP Plant Solutions?</h2>
+            <p>
+                Whether you require an industrial
+                effluent treatment plant, residential
+                sewage treatment plant or customized
+                wastewater recycling system, Sandor
+                Tescon Aqua can help you identify
+                suitable treatment solutions for
+                your project requirements.
+            </p>
+            <a href="../contact.html" class="btn">Discuss Your Requirement<i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div id="footer-container"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../Assets/JS/include.js"></script>
+
+</body>
+</html>
