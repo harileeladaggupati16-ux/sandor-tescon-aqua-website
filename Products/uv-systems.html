@@ -6,108 +6,44 @@
 
     <title>UV Systems | Sandor Tescon Aqua</title>
 
-    <meta name="description" content="Sandor Tescon Aqua provides UV water disinfection systems for commercial, industrial, drinking water, and wastewater treatment applications.">
-    <meta name="keywords" content="UV systems, UV water treatment, ultraviolet water disinfection, UV sterilizer, industrial UV system, commercial UV system, Sandor Tescon Aqua">
+    <meta name="description" content="Sandor Tescon Aqua provides UV water treatment and ultraviolet disinfection systems for drinking water, industrial water treatment, wastewater treatment and commercial applications.">
+    <meta name="keywords" content="UV systems, UV water treatment, ultraviolet disinfection system, industrial UV system, UV water purifier, UV sterilizer, commercial UV disinfection, water treatment UV systems, Sandor Tescon Aqua">
     <meta name="robots" content="index, follow">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.yourdomain.com/Applications/uv-systems.html">
-
-    <!-- Favicon -->
+    <link rel="canonical" href="https://www.yourdomain.com/Products/uv-systems.html">
     <link rel="icon" href="../Assets/Images/favicon.png">
 
-    <!-- Bootstrap CSS -->
+    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../Assets/CSS/style.css">
+
     <style>
-
-    /* GLOBAL */
+    
+    /* UV SYSTEMS PAGE */
     :root{
-        --primary:#087fce;
-        --primary-dark:#05649f;
-        --secondary:#00a8c6;
-        --dark:#102a43;
-        --text:#52606d;
-        --light:#f4f9fc;
+        --primary:#007f9b;
+        --primary-dark:#063b52;
+        --secondary:#00a6b8;
+        --dark:#102f40;
+        --text:#5d6d76;
+        --light:#f4f9fb;
+        --border:#e3edf1;
         --white:#ffffff;
-        --border:#dce8f0;
-        --shadow:0 15px 45px rgba(16, 42, 67, 0.10);
-        --shadow-hover:0 22px 55px rgba(16, 42, 67, 0.16);
-        --radius:20px;
     }
 
-    html{
-        scroll-behavior:smooth;
-    }
-
-    body{
-        margin:0;
-        font-family:"Inter", sans-serif;
-        color:var(--text);
-        background:#ffffff;
-        line-height:1.7;
-        overflow-x:hidden;
-    }
-
-    h1,h2,h3,h4,h5,h6{
-        font-family:"Poppins", sans-serif;
-        color:var(--dark);
-        font-weight:700;
-        line-height:1.25;
-    }
-
-    p{
-        margin-bottom:1rem;
-    }
-
-    a{
-        text-decoration:none;
-        transition:all 0.3s ease;
-    }
-
-    /* SECTION LABEL */
-    .section-label{
-        display:inline-block;
-        color:var(--primary);
-        font-family:"Poppins", sans-serif;
-        font-size:13px;
-        font-weight:700;
-        letter-spacing:1.8px;
-        text-transform:uppercase;
-        margin-bottom:12px;
-    }
-
-    .section-label::before{
-        content:"";
-        display:inline-block;
-        width:28px;
-        height:2px;
-        background:var(--secondary);
-        margin-right:9px;
-        vertical-align:middle;
-    }
-
-    h2{
-        font-size:clamp(30px, 4vw, 44px);
-        margin-bottom:20px;
-        letter-spacing:-0.5px;
-    }
-
-    h2 span{
-        display:block;
-        color:var(--primary);
-    }
-
-    /* HERO SECTION */
-    .product-hero{
+    /* HERO */
+    .page-hero{
         position:relative;
         min-height:560px;
         display:flex;
@@ -115,675 +51,1217 @@
         overflow:hidden;
         background:
             linear-gradient(
-                90deg,
-                rgba(5, 35, 58, 0.94),
-                rgba(5, 75, 112, 0.82),
-                rgba(5, 120, 160, 0.60)
+                110deg,
+                rgba(3,42,59,0.96),
+                rgba(7, 167, 203, 0.86)
             ),
-            url("../Assets/Images/uv-system.jpg") center/cover no-repeat;
+            url("../Assets/Images/uv-system.jpg")
+            center / cover no-repeat;
     }
 
-    .product-hero::before{
+    .page-hero::before{
         content:"";
         position:absolute;
         width:500px;
         height:500px;
-        right:-150px;
-        top:-180px;
         border-radius:50%;
-        background:rgba(255, 255, 255, 0.07);
+        background:rgba(0, 188, 212, 0.12);
+        top:-220px;
+        right:-100px;
     }
 
-    .product-hero::after{
+    .page-hero::after{
         content:"";
         position:absolute;
         width:350px;
         height:350px;
-        right:80px;
-        bottom:-200px;
         border-radius:50%;
-        background:rgba(0, 204, 255, 0.10);
+        border:1px solid rgba(255,255,255,0.12);
+        bottom:-180px;
+        left:-80px;
     }
 
-    .product-hero .container{
+    .page-hero .container{
         position:relative;
         z-index:2;
     }
 
-    .product-hero-content{
-        max-width:760px;
+    .page-hero-content{
+        color:#ffffff;
         padding:80px 0;
     }
 
-    .product-hero .section-label{
-        color:#8ee8ff;
+    .hero-label{
+        display:inline-flex;
+        align-items:center;
+        gap:9px;
+        padding:9px 16px;
+        border:1px solid rgba(255,255,255,0.22);
+        border-radius:50px;
+        background:rgba(255,255,255,0.08);
+        backdrop-filter:blur(10px);
+        color:#d8f9ff;
+        font-size:12px;
+        font-weight:700;
+        letter-spacing:2px;
+        margin-bottom:24px;
     }
 
-    .product-hero h1{
-        color:#ffffff;
-        font-size:clamp(42px, 6vw, 72px);
-        font-weight:800;
-        letter-spacing:-1.5px;
-        margin-bottom:22px;
-    }
-
-    .product-hero h1 span{
-        display:block;
-        color:#74dcff;
-    }
-
-    .product-hero p{
-        max-width:700px;
-        color:rgba(255, 255, 255, 0.88);
-        font-size:18px;
-        line-height:1.8;
-    }
-
-    .product-hero .btn-outline-primary{
-        border-color:rgba(255, 255, 255, 0.7);
-        color:#ffffff;
-        background:transparent;
-    }
-
-    .product-hero .btn-outline-primary:hover{
-        background:#ffffff;
-        border-color:#ffffff;
-        color:var(--primary);
-    }
-
-    /* BUTTONS */
-    .btn-primary{
-        background:var(--primary);
-        border-color:var(--primary);
-    }
-
-    .btn-primary:hover{
-        background:var(--primary-dark);
-        border-color:var(--primary-dark);
-    }
-
-    .quote-btn{
-        border-radius:30px;
-        padding:10px 22px;
-    }
-
-    /* OVERVIEW */
-    #overview{
-        background:#ffffff;
-        padding-top:90px !important;
-        padding-bottom:90px !important;
-    }
-
-    .product-image-card{
-        position:relative;
-        overflow:hidden;
-        border-radius:24px;
-        padding:10px;
-        background:linear-gradient(135deg, #e8f7ff, #ffffff);
-        box-shadow:var(--shadow);
-    }
-
-    .product-image-card::after{
-        content:"";
-        position:absolute;
-        inset:10px;
-        border:1px solid rgba(8, 127, 206, 0.15);
-        border-radius:18px;
-        pointer-events:none;
-    }
-
-    .product-image-card img{
-        width:100%;
-        height:430px;
-        object-fit:cover;
-        display:block;
-        border-radius:18px;
-        transition:transform 0.6s ease;
-    }
-
-    .product-image-card:hover img{
-        transform:scale(1.04);
-    }
-
-    #overview ul li{
-        color:#40566a;
+    .hero-label i{
         font-size:15px;
     }
 
-    #overview ul li i{
-        color:var(--primary);
+    .page-hero-content h1{
+        font-family:"Poppins", sans-serif;
+        font-size:clamp(42px, 5vw, 65px);
+        font-weight:700;
+        line-height:1.12;
+        letter-spacing:-1.5px;
+        margin-bottom:25px;
+        color:#ffffff;
+    }
+
+    .page-hero-content h1 span{
+        color:#70e7f2;
+    }
+
+    .page-hero-content > p{
+        max-width:650px;
         font-size:17px;
+        line-height:1.8;
+        color:rgba(255,255,255,0.82);
+        margin-bottom:35px;
     }
 
-    /* LIGHT SECTIONS */
-    .bg-light{
-        background:linear-gradient(180deg, #f6fbfe 0%, #eef8fc 100%) !important;
+    /* HERO BUTTONS */
+    .hero-buttons{
+        display:flex;
+        flex-wrap:wrap;
+        gap:14px;
     }
 
-    /* PRODUCT CARDS */
-    .product-card{
-        position:relative;
-        height:100%;
+    .hero-btn-primary,
+    .hero-btn-outline{
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        gap:10px;
+        padding:14px 24px;
+        border-radius:10px;
+        font-weight:600;
+        text-decoration:none;
+        transition: all 0.3s ease;
+    }
+
+    .hero-btn-primary{
         background:#ffffff;
-        border:1px solid #e1edf4;
-        border-radius:20px;
-        padding:34px 30px;
-        box-shadow:0 8px 30px rgba(16, 42, 67, 0.06);
+        color:#063b52;
+    }
+
+    .hero-btn-primary:hover{
+        transform:translateY(-3px);
+        background:#e9fbff;
+        color:#063b52;
+    }
+
+    .hero-btn-outline{
+        color:#ffffff;
+        border:1px solid rgba(255,255,255,0.35);
+        background:rgba(255,255,255,0.06);
+    }
+
+    .hero-btn-outline:hover{
+        transform:translateY(-3px);
+        background:rgba(255,255,255,0.14);
+        color:#ffffff;
+    }
+
+    /* HERO IMAGE */
+    .page-hero-image{
+        text-align:center;
+        width:100%;
+    }
+
+    .page-hero-image img{
+        width:115%;
+        max-width:650px;
+        max-height:550px;
+        object-fit:contain;
+        border-radius:18px;
+        transform:scale(1.08);
+    }
+
+    /* COMMON SECTIONS */
+    .section-space{
+        padding:100px 0;
+    }
+
+    .section-label{
+        display:inline-block;
+        color:var(--primary);
+        font-size:12px;
+        font-weight:700;
+        letter-spacing:2px;
+        margin-bottom:14px;
+    }
+
+    .section-title{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:clamp(30px, 4vw, 46px);
+        font-weight:700;
+        line-height:1.18;
+        margin-bottom:20px;
+    }
+
+    .section-text{
+        color:var(--text);
+        font-size:16px;
+        line-height:1.9;
+    }
+
+    /* INTRODUCTION */
+    .intro-section{
+        background:#ffffff;
+    }
+
+    .intro-card{
+        position:relative;
+        background:linear-gradient(145deg, #ffffff, #f6fbfc);
+        border:1px solid var(--border);
+        border-radius:24px;
+        padding:42px;
+        height:100%;
         overflow:hidden;
         transition:all 0.35s ease;
     }
 
-    .product-card::before{
+    .intro-card::before{
         content:"";
         position:absolute;
-        top:0;
-        left:0;
-        width:100%;
-        height:4px;
-        background:linear-gradient(90deg, var(--primary), var(--secondary));
-        transform:scaleX(0);
-        transform-origin:left;
-        transition:transform 0.35s ease;
+        width:180px;
+        height:180px;
+        border-radius:50%;
+        background:rgba(0,166,184,0.06);
+        right:-70px;
+        top:-70px;
     }
 
-    .product-card:hover{
-        transform:translateY(-9px);
-        box-shadow:var(--shadow-hover);
-        border-color:#cfe8f5;
+    .intro-card:hover{
+        transform:translateY(-6px);
+        border-color:#b8dfe7;
+        box-shadow:0 20px 50px rgba(0,70,90,0.09);
     }
 
-    .product-card:hover::before{
-        transform:scaleX(1);
-    }
-
-    .product-card-icon{
+    .intro-icon{
+        position:relative;
         width:68px;
         height:68px;
         display:flex;
         align-items:center;
         justify-content:center;
         border-radius:18px;
-        margin-bottom:22px;
-        background:linear-gradient(135deg, #e5f7ff, #d5f1ff);
+        background:linear-gradient(135deg, #e2f8fb, #f2fdff);
         color:var(--primary);
-        font-size:30px;
+        font-size:29px;
+        margin-bottom:25px;
+    }
+
+    .intro-card h3,
+    .intro-card h4{
+        position:relative;
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:23px;
+        font-weight:600;
+        margin-bottom:15px;
+    }
+
+    .intro-card p{
+        position:relative;
+        color:var(--text);
+        line-height:1.85;
+        margin-bottom:0;
+    }
+
+    /* APPLICATION CARDS */
+    .applications-section{
+        background:var(--light);
+    }
+
+    .application-card{
+        position:relative;
+        height:100%;
+        background:#ffffff;
+        border:1px solid var(--border);
+        border-radius:22px;
+        padding:34px;
+        overflow:hidden;
         transition:all 0.35s ease;
     }
 
-    .product-card:hover .product-card-icon{
-        background:linear-gradient(135deg, var(--primary), var(--secondary));
-        color:#ffffff;
-        transform:rotate(-3deg) scale(1.05);
+    .application-card::before{
+        content:"";
+        position:absolute;
+        left:0;
+        top:0;
+        width:100%;
+        height:3px;
+        background:linear-gradient(90deg,var(--primary),var(--secondary));
+        transform:scaleX(0);
+        transform-origin:left;
+        transition:transform 0.35s ease;
     }
 
-    .product-card h4{
-        font-size:21px;
+    .application-card:hover::before{
+        transform:scaleX(1);
+    }
+
+    .application-card:hover{
+        transform:translateY(-8px);
+        border-color:#c9e5eb;
+        box-shadow:0 20px 45px rgba(13,72,91,0.10);
+    }
+
+    .application-icon{
+        width:62px;
+        height:62px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        border-radius:17px;
+        background:#eaf9fb;
+        color:var(--primary);
+        font-size:27px;
+        margin-bottom:24px;
+        transition:all 0.3s ease;
+    }
+
+    .application-card:hover .application-icon{
+        background:var(--primary);
+        color:#ffffff;
+        transform:scale(1.05);
+    }
+
+    .application-card h4{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:20px;
+        font-weight:600;
         margin-bottom:13px;
     }
 
-    .product-card p{
-        color:#657786;
+    .application-card p{
+        color:var(--text);
         font-size:15px;
-        line-height:1.75;
-        min-height:105px;
+        line-height:1.8;
+        margin-bottom:0;
     }
 
-    .product-card .btn{
-        margin-top:10px;
+    /* REQUIREMENTS */
+    .requirement-list{
+        list-style:none;
+        padding:0;
+        margin:0;
     }
 
-    /* PROCESS */
-    .process-card{
-        height:100%;
-        position:relative;
-        background:#ffffff;
-        border:1px solid #e2edf3;
-        border-radius:18px;
-        padding:30px 25px;
-        box-shadow:0 7px 25px rgba(16, 42, 67, 0.05);
-        transition:all 0.35s ease;
+    .requirement-list li{
+        display:flex;
+        align-items:flex-start;
+        gap:14px;
+        padding:15px 0;
+        border-bottom:1px solid #edf2f4;
+        color:#566871;
+        line-height:1.7;
     }
 
-    .process-card:hover{
-        transform:translateY(-7px);
-        box-shadow:var(--shadow);
-        border-color:#c9e8f7;
+    .requirement-list li:last-child{
+        border-bottom:none;
     }
 
-    .process-number{
-        width:52px;
-        height:52px;
+    .requirement-list i{
+        flex-shrink:0;
+        width:25px;
+        height:25px;
         display:flex;
         align-items:center;
         justify-content:center;
         border-radius:50%;
-        background:linear-gradient(135deg, var(--primary), var(--secondary));
-        color:#ffffff;
-        font-family:"Poppins", sans-serif;
-        font-size:15px;
-        font-weight:700;
+        background:#e7f8fa;
+        color:var(--primary);
+        font-size:14px;
+        margin-top:2px;
+    }
+
+    /* SOLUTION CARDS */
+    .solution-card{
+        position:relative;
+        height:100%;
+        padding:35px;
+        background:#ffffff;
+        border:1px solid var(--border);
+        border-radius:22px;
+        transition:all 0.35s ease;
+        overflow:hidden;
+    }
+
+    .solution-card:hover{
+        transform:translateY(-7px);
+        border-color:#b8dfe7;
+        box-shadow:0 18px 45px rgba(13,72,91,0.10);
+    }
+
+    .solution-icon{
+        width:58px;
+        height:58px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        border-radius:16px;
+        background:#eaf8fa;
+        color:var(--primary);
+        font-size:25px;
         margin-bottom:22px;
-        box-shadow:0 8px 20px rgba(8, 127, 206, 0.20);
+    }
+
+    .solution-card h4{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
+        font-size:20px;
+        font-weight:600;
+        margin-bottom:12px;
+    }
+
+    .solution-card p{
+        color:var(--text);
+        line-height:1.8;
+        margin-bottom:0;
+    }
+
+    /* PROCESS */
+    .process-section{
+        background:#ffffff;
+    }
+
+    .process-card{
+        position:relative;
+        text-align:center;
+        padding:25px 20px;
+    }
+
+    .process-number{
+        width:64px;
+        height:64px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        margin:0 auto 23px;
+        border-radius:50%;
+        background:linear-gradient(135deg,var(--primary),var(--secondary));
+        color:#ffffff;
+        font-size:18px;
+        font-weight:700;
+        box-shadow:0 10px 25px rgba(0,134,168,0.20);
     }
 
     .process-card h5{
+        font-family:"Poppins", sans-serif;
+        color:var(--dark);
         font-size:18px;
+        font-weight:600;
         margin-bottom:10px;
     }
 
     .process-card p{
+        max-width:240px;
+        margin:auto;
+        color:var(--text);
         font-size:14px;
-        color:#687b89;
-        margin-bottom:0;
-    }
-
-    /* APPLICATIONS */
-    .application-item{
-        height:100%;
-        background:#ffffff;
-        border:1px solid #e0edf4;
-        border-radius:16px;
-        padding:25px 22px;
-        transition:all 0.3s ease;
-    }
-
-    .application-item:hover{
-        transform:translateY(-5px);
-        border-color:#b9e3f5;
-        box-shadow:0 12px 30px rgba(16, 42, 67, 0.08);
-    }
-
-    .application-item i{
-        display:inline-flex;
-        width:50px;
-        height:50px;
-        align-items:center;
-        justify-content:center;
-        border-radius:13px;
-        margin-bottom:15px;
-        background:#eaf8ff;
-        color:var(--primary);
-        font-size:23px;
-    }
-
-    .application-item h5{
-        font-size:17px;
-        margin-bottom:8px;
-    }
-
-    .application-item p{
-        color:#6b7d8b;
-        font-size:13px;
-        line-height:1.65;
-        margin-bottom:0;
-    }
+        line-height:1.75;
+    } 
 
     /* CTA */
-    .product-cta{
+    .water-cta{
         position:relative;
         overflow:hidden;
-        background:linear-gradient(135deg, #062e4c, #075c8b, #008ca8);
+        padding:75px 50px;
+        border-radius:28px;
+        text-align:center;
         color:#ffffff;
+        background:
+            radial-gradient(
+                circle at 90% 10%,
+                rgba(76,224,239,0.20),
+                transparent 30%
+            ),
+            linear-gradient(
+                135deg,
+                #06384f,
+                #007f9b
+            );
     }
 
-    .product-cta::before{
-        content:"";
-        position:absolute;
-        width:450px;
-        height:450px;
-        border-radius:50%;
-        right:-180px;
-        top:-220px;
-        background:rgba(255, 255, 255, 0.06);
-    }
-
-    .product-cta::after{
+    .water-cta::before{
         content:"";
         position:absolute;
         width:300px;
         height:300px;
         border-radius:50%;
-        left:-150px;
-        bottom:-180px;
-        background:rgba(255, 255, 255, 0.05);
+        border:1px solid rgba(255,255,255,0.10);
+        right:-100px;
+        bottom:-160px;
     }
 
-    .product-cta .container{
+    .water-cta h2{
+        position:relative;
+        font-family:"Poppins", sans-serif;
+        font-size:clamp(30px,4vw,45px);
+        font-weight:700;
+        margin-bottom:16px;
+        color:#ffffff;
+    }
+
+    .water-cta p{
+        position:relative;
+        max-width:700px;
+        margin:0 auto 30px;
+        color:rgba(255,255,255,0.82);
+        line-height:1.8;
+    }
+
+    .water-cta .btn{
+        position:relative;
+        padding:14px 28px;
+        border:none;
+        border-radius:10px;
+        background:#ffffff;
+        color:var(--primary-dark);
+        font-weight:600;
+        transition:all 0.3s ease;
+    }
+
+    .water-cta .btn:hover{
+        transform:translateY(-3px);
+        background:#e9fbff;
+    }
+
+    /* FOOTER */
+    .footer-section{
+        position:relative;
+        overflow:hidden;
+        padding:75px 0 0;
+        color:#a9c0cc;
+        background:linear-gradient(135deg, #031c2d, #062f49 50%, #064b60);
+    }
+
+    .footer-section .container{
         position:relative;
         z-index:2;
     }
 
-    .product-cta .section-label{
-        color:#8ee8ff;
+    .footer-logo{
+        display:block;
+        width:auto;
+        height:58px;
+        max-width:220px;
+        object-fit:contain;
+        margin-bottom:20px;
     }
 
-    .product-cta h2{
+    .footer-section p{
+        max-width:400px;
+        margin:0;
+        color:#9eb7c4;
+        font-size:14px;
+        line-height:1.9;
+    }
+
+    .footer-section h5{
+        position:relative;
+        display:inline-block;
         color:#ffffff;
-        margin-bottom:18px;
+        font-family:"Poppins", sans-serif;
+        font-size:17px;
+        font-weight:600;
+        margin-bottom:24px;
+        padding-bottom:10px;
     }
 
-    .product-cta h2 span{
-        color:#75ddff;
+    .footer-section h5::after{
+        content:"";
+        position:absolute;
+        left:0;
+        bottom:0;
+        width:32px;
+        height:3px;
+        border-radius:10px;
+        background:linear-gradient(90deg, #35d5e8, #00a8c6);
     }
 
-    .product-cta p{
-        max-width:680px;
-        margin:0 auto 25px;
-        color:rgba(255, 255, 255, 0.82);
+    .footer-links{
+        list-style:none;
+        padding:0;
+        margin:0;
+    }
+
+    .footer-links li{
+        margin-bottom:12px;
+    }
+
+    .footer-links a{
+        color:#9eb7c4;
+        font-size:14px;
+        text-decoration:none;
+        transition:all 0.3s ease;
+    }
+
+    .footer-links a:hover{
+        color:#65e6f4;
+        padding-left:4px;
+    }
+
+    .footer-contact{
+        display:flex;
+        align-items:flex-start;
+        margin-bottom:15px;
+        color:#9eb7c4;
+        font-size:14px;
+        line-height:1.7;
+    }
+
+    .footer-contact i{
+        flex-shrink:0;
+        width:36px;
+        height:36px;
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        margin-right:11px;
+        border-radius:10px;
+        background:rgba(67,218,235,0.10);
+        border:1px solid rgba(67,218,235,0.15);
+        color:#58dceb;
         font-size:16px;
     }
 
-    .product-cta .btn-primary{
-        background:#ffffff;
-        color:var(--primary);
-        border-color:#ffffff;
-        box-shadow:0 10px 30px rgba(0, 0, 0, 0.16);
+    .footer-section hr{
+        height:1px;
+        border:0;
+        margin:48px 0 22px;
+        opacity:1;
+        background:linear-gradient(
+            90deg,
+            transparent,
+            rgba(120,220,235,0.25),
+            transparent
+        );
     }
 
-    .product-cta .btn-primary:hover{
-        background:#eaf8ff;
-        color:var(--primary-dark);
+    .footer-section .copyright{
+        padding:0 0 23px;
+        text-align:center;
     }
 
-    /* SECTION SPACING */
-    section.py-5{
-        padding-top:90px !important;
-        padding-bottom:90px !important;
+    .footer-section .copyright p{
+        max-width:none;
+        margin:0;
+        color:#7893a0;
+        font-size:13px;
     }
 
     /* RESPONSIVE */
     @media (max-width:991px){
-
-        .product-hero{
-            min-height:500px;
+        .page-hero{
+            min-height:auto;
         }
 
-        .product-hero-content{
-            padding:65px 0;
+        .page-hero-content{
+            padding:65px 0 20px;
         }
 
-        .product-image-card img{
-            height:380px;
+        .page-hero-image{
+            padding-bottom:50px;
+        }
+
+        .page-hero-image img{
+            width:100%;
+            max-width:550px;
+            transform:none;
+        }
+
+        .section-space{
+            padding:80px 0;
         }
 
     }
 
     @media (max-width:767px){
 
-        .product-hero{
-            min-height:540px;
-            background-position:center;
+        .page-hero{
+            text-align:center;
         }
 
-        .product-hero-content{
-            padding:60px 0;
+        .page-hero-content{
+            padding:60px 15px 15px;
         }
 
-        .product-hero h1{
-            font-size:42px;
+        .page-hero-content h1{
+            font-size:40px;
+            letter-spacing:-1px;
         }
 
-        .product-hero p{
+        .page-hero-content > p{
             font-size:16px;
         }
 
-        .product-hero .btn{
-            margin-bottom:10px;
+        .hero-buttons{
+            justify-content:center;
         }
 
-        section.py-5,
-        #overview{
-            padding-top:65px !important;
-            padding-bottom:65px !important;
+        .hero-btn-primary,
+        .hero-btn-outline{
+            width:100%;
+            max-width:280px;
         }
 
-        .product-image-card img{
-            height:300px;
+        .page-hero-image{
+            margin-top:15px;
         }
 
-        .product-card{
-            padding:28px 24px;
+        .page-hero-image img{
+            width:100%;
+            max-height:400px;
         }
 
-        .product-card p{
-            min-height:auto;
+        .section-space{
+            padding:65px 0;
+        }
+
+        .intro-card,
+        .application-card,
+        .solution-card{
+            padding:28px;
+        }
+
+        .water-cta{
+            padding:50px 25px;
+            border-radius:22px;
         }
 
     }
 
     @media (max-width:480px){
 
-        .product-hero h1{
-            font-size:36px;
+        .page-hero-content h1{
+            font-size:34px;
         }
 
-        h2{
-            font-size:30px;
-        }
-
-        .product-hero .btn{
-            width:100%;
-        }
-
-        .product-image-card img{
-            height:250px;
+        .hero-label{
+            font-size:10px;
+            letter-spacing:1.5px;
         }
 
     }
+
     </style>
 </head>
 
 <body>
-
 <!-- NAVBAR LOAD -->
 <div id="navbar-container"></div>
 
-<!-- PAGE HERO -->
-<section class="product-hero">
+<!-- HERO  -->
+<section class="page-hero">
     <div class="container">
-        <div class="product-hero-content">
-            <span class="section-label">ADVANCED WATER TREATMENT TECHNOLOGY</span>
-
-            <h1>Advanced<span>UV Water Disinfection Systems</span></h1>
-            <p>
-                Reliable ultraviolet water disinfection systems
-                designed to support effective microbial control
-                in drinking water, commercial, industrial,
-                and water treatment applications.
-            </p>
-
-            <div class="mt-4">
-                <a href="/contact.html" class="btn btn-primary quote-btn me-2">Request a Quote</a>
-                <a href="#overview" class="btn btn-outline-primary quote-btn">Explore UV Systems</a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- UV SYSTEM OVERVIEW -->
-<section id="overview" class="py-5">
-    <div class="container py-4">
         <div class="row align-items-center g-5">
 
-            <!-- IMAGE -->
-            <div class="col-lg-6">
-                <div class="product-image-card">
-                    <img src="../Assets/Images/uv-system.jpg" alt="UV Water Disinfection System" class="img-fluid">
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-7">
+                <div class="page-hero-content">
+                    <span class="hero-label"><i class="bi bi-brightness-high"></i>UV WATER TREATMENT SYSTEMS</span>
+
+                    <h1>Advanced<span>UV Disinfection Systems</span>for Pure Water Treatment</h1>
+                    <p>
+                        Reliable ultraviolet water treatment
+                        systems designed for drinking water,
+                        industrial water treatment, commercial
+                        applications and water disinfection.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="../contact.html" class="hero-btn-primary">Discuss Your Requirement<i class="bi bi-arrow-right"></i></a>
+                        <a href="../contact.html" class="hero-btn-outline">Explore UV Solutions</a>
+                    </div>
                 </div>
             </div>
 
-            <!-- CONTENT -->
-            <div class="col-lg-6">
-                <span class="section-label">UV WATER TREATMENT</span>
-                <h2>Effective Ultraviolet<span>Water Disinfection Technology</span></h2>
-                <p>
-                    Ultraviolet (UV) water disinfection is a
-                    treatment process that uses UV light to
-                    inactivate microorganisms in water.
-                </p>
-                <p>
-                    UV systems are used in water treatment
-                    applications where additional microbial
-                    disinfection is required. The system
-                    configuration depends on water quality,
-                    flow rate, and the intended application.
-                </p>
-
-                <ul class="list-unstyled mt-4">
-                    <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i>Ultraviolet-based water disinfection</li>
-                    <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i>Commercial and industrial applications</li>
-                    <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i>Compact and application-specific systems</li>
-                    <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i>Suitable for integration into water treatment plants</li>
-                </ul>
+            <!-- RIGHT IMAGE -->
+            <div class="col-lg-5">
+                <div class="page-hero-image">
+                    <img src="../Assets/Images/uv-system.jpg" alt="UV System" class="img-fluid">
+                </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- TYPES OF UV SYSTEMS -->
-<section class="py-5 bg-light">
-    <div class="container py-4">
-        <div class="text-center mb-5">
-            <span class="section-label">UV DISINFECTION SOLUTIONS</span>
+<!-- INTRODUCTION -->
+<section class="section-space intro-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <span class="section-label">UV WATER TREATMENT</span>
 
-            <h2>Our UV System<span>Solutions</span></h2>
-            <p class="mx-auto" style="max-width:750px;">
-                UV water disinfection systems can be selected
-                according to water flow, treatment capacity,
-                installation requirements, and application needs.
+                <h2 class="section-title">Advanced Ultraviolet Disinfection Technology</h2>
+                <p class="section-text">
+                    Ultraviolet (UV) water treatment is a
+                    disinfection process that uses UV-C light
+                    to inactivate microorganisms in water.
+                    It provides a physical disinfection
+                    method without requiring the addition
+                    of chemical disinfectants.
+                </p>
+
+                <p class="section-text">
+                    Sandor Tescon Aqua provides UV water
+                    treatment solutions for drinking water
+                    systems, commercial facilities,
+                    industrial processes and suitable
+                    wastewater treatment applications.
+                </p>
+
+                <p class="section-text">
+                    UV systems can be selected according
+                    to water flow rate, UV transmittance,
+                    water quality, required UV dose and
+                    operating conditions.
+                </p>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <i class="bi bi-brightness-high"></i>
+                    </div>
+
+                    <h4>UV Disinfection Technology</h4>
+                    <p>
+                        UV-C radiation is used to inactivate
+                        microorganisms as water passes
+                        through a specially designed UV
+                        chamber. Proper system sizing and
+                        operating conditions are essential
+                        for effective disinfection.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- UV SYSTEM COMPONENTS -->
+<section class="section-space applications-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">UV SYSTEM COMPONENTS</span>
+
+            <h2 class="section-title">Key Components of UV Systems</h2>
+            <p class="section-text mx-auto" style="max-width:760px;">
+                A UV disinfection system incorporates
+                specialized components to provide
+                controlled ultraviolet treatment and
+                reliable operation.
             </p>
         </div>
 
         <div class="row g-4">
-            <!-- COMMERCIAL UV -->
-            <div class="col-lg-4 col-md-6">
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <i class="bi bi-droplet-half"></i>
+            <!-- UV CHAMBER -->
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-box-seam"></i>
                     </div>
 
-                    <h4>Commercial UV Systems</h4>
+                    <h4>UV Reactor Chamber</h4>
                     <p>
-                        UV disinfection solutions for commercial
-                        buildings, offices, institutions, hotels,
-                        and other water treatment applications.
+                        The UV chamber provides a controlled
+                        flow passage where water is exposed
+                        to ultraviolet radiation for
+                        disinfection.
                     </p>
-                    <a href="/contact.html" class="btn btn-outline-primary">Enquire Now</a>
                 </div>
             </div>
 
-            <!-- INDUSTRIAL UV -->
-            <div class="col-lg-4 col-md-6">
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <i class="bi bi-building-gear"></i>
+            <!-- UV LAMP -->
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-lightbulb"></i>
                     </div>
 
-                    <h4>Industrial UV Systems</h4>
+                    <h4>UV-C Lamps</h4>
                     <p>
-                        UV treatment systems for industrial
-                        water treatment plants, process water,
-                        and larger-capacity applications.
+                        UV-C lamps generate ultraviolet
+                        radiation used for microorganism
+                        inactivation during the treatment
+                        process.
                     </p>
-                    <a href="/contact.html" class="btn btn-outline-primary">Enquire Now</a>
                 </div>
             </div>
 
-            <!-- CUSTOMIZED UV -->
-            <div class="col-lg-4 col-md-6">
-                <div class="product-card">
-                    <div class="product-card-icon">
+            <!-- QUARTZ SLEEVE -->
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-shield"></i>
+                    </div>
+
+                    <h4>Quartz Sleeves</h4>
+                    <p>
+                        Quartz sleeves protect UV lamps
+                        from direct water contact while
+                        allowing ultraviolet radiation
+                        to pass into the treatment chamber.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CONTROL PANEL -->
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
                         <i class="bi bi-sliders"></i>
                     </div>
 
-                    <h4>Customized UV Solutions</h4>
+                    <h4>Control Panel</h4>
                     <p>
-                        Application-specific UV system
-                        configurations based on water quality,
-                        flow rate, and treatment requirements.
+                        Electrical control panels support
+                        UV system operation, lamp control
+                        and monitoring functions.
                     </p>
-                    <a href="/contact.html" class="btn btn-outline-primary">Discuss Your Requirement</a>
+                </div>
+            </div>
+
+            <!-- BALLAST -->
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-lightning-charge"></i>
+                    </div>
+
+                    <h4>Electronic Ballast</h4>
+                    <p>
+                        Electronic ballast units provide
+                        the required electrical power
+                        for UV lamp operation.
+                    </p>
+                </div>
+            </div>
+
+            <!-- MONITORING -->
+            <div class="col-md-6 col-lg-4">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="bi bi-speedometer2"></i>
+                    </div>
+
+                    <h4>Monitoring System</h4>
+                    <p>
+                        UV intensity sensors and monitoring
+                        equipment can be incorporated
+                        according to the required system
+                        configuration.
+                    </p>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- HOW UV SYSTEM WORKS -->
-<section class="py-5">
-    <div class="container py-4">
-        <div class="text-center mb-5">
-            <span class="section-label">DISINFECTION PROCESS</span>
+<!-- APPLICATIONS -->
+<section class="section-space">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="section-label">APPLICATIONS</span>
 
-            <h2>How a UV System<span>Works</span></h2>
-            <p class="mx-auto" style="max-width:750px;">
-                A UV water disinfection system exposes flowing
-                water to ultraviolet light inside a treatment
-                chamber.
+                <h2 class="section-title">UV Water Disinfection Applications</h2>
+                <p class="section-text">
+                    UV disinfection systems can be
+                    integrated into different water
+                    treatment processes where
+                    ultraviolet disinfection is required.
+                    System selection depends on water
+                    quality, flow rate and the required
+                    UV dose.
+                </p>
+
+                <ul class="requirement-list mt-4">
+                    <li><i class="bi bi-check-circle-fill"></i><span>Drinking water treatment</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Commercial water treatment</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Industrial water treatment</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>RO plant water disinfection</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Food and beverage processing</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Swimming pool water treatment</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Suitable wastewater treatment applications</span></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="row g-4">
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-droplet-half"></i>
+                            </div>
+
+                            <h4>Drinking Water</h4>
+                            <p>UV disinfection systems for suitable drinking water treatment applications.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-building"></i>
+                            </div>
+
+                            <h4>Commercial Use</h4>
+                            <p>UV water treatment systems for commercial buildings, facilities and institutions.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-gear-wide-connected"></i>
+                            </div>
+
+                            <h4>Industrial Use</h4>
+                            <p>UV disinfection integration for industrial water treatment processes.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="solution-card">
+                            <div class="solution-icon">
+                                <i class="bi bi-water"></i>
+                            </div>
+
+                            <h4>RO Systems</h4>
+                            <p>UV treatment can be used at suitable stages of reverse osmosis water treatment systems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- UV SOLUTIONS -->
+<section class="section-space applications-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">UV SOLUTIONS</span>
+
+            <h2 class="section-title">UV Treatment Solutions</h2>
+            <p class="section-text mx-auto" style="max-width:760px;">
+                Different UV treatment configurations
+                can be selected according to flow rate,
+                treatment requirements and installation
+                conditions.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- INDUSTRIAL UV -->
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-gear-wide-connected"></i>
+                    </div>
+
+                    <h4>Industrial UV Systems</h4>
+                    <p>UV disinfection equipment for industrial water treatment and process water applications.</p>
+                </div>
+            </div>
+
+            <!-- COMMERCIAL UV -->
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-buildings"></i>
+                    </div>
+
+                    <h4>Commercial UV Systems</h4>
+                    <p>UV water disinfection solutions for commercial buildings, institutions and facilities.</p>
+                </div>
+            </div>
+
+            <!-- RO UV -->
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-water"></i>
+                    </div>
+
+                    <h4>RO Plant UV Systems</h4>
+                    <p>UV disinfection systems for integration with suitable reverse osmosis plants.</p>
+                </div>
+            </div>
+
+            <!-- DRINKING WATER -->
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-cup-straw"></i>
+                    </div>
+
+                    <h4>Drinking Water UV Systems</h4>
+                    <p>Ultraviolet disinfection solutions for suitable drinking water treatment requirements.</p>
+                </div>
+            </div>
+
+            <!-- PROCESS WATER -->
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-droplet"></i>
+                    </div>
+
+                    <h4>Process Water UV Systems</h4>
+                    <p>UV treatment configurations for suitable industrial and commercial process water.</p>
+                </div>
+            </div>
+
+            <!-- CUSTOMIZED UV -->
+            <div class="col-md-6 col-lg-4">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="bi bi-sliders"></i>
+                    </div>
+
+                    <h4>Customized UV Solutions</h4>
+                    <p>UV system configurations selected according to project flow rate and treatment requirements.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- UV TREATMENT PROCESS -->
+<section class="section-space process-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-label">UV TREATMENT PROCESS</span>
+
+            <h2 class="section-title">How UV Water Disinfection Works</h2>
+            <p class="section-text mx-auto" style="max-width:760px;">
+                UV water treatment uses ultraviolet
+                radiation to inactivate microorganisms
+                as water flows through a specially
+                designed disinfection chamber.
             </p>
         </div>
 
         <div class="row g-4">
             <!-- STEP 1 -->
-            <div class="col-lg-3 col-md-6">
+            <div class="col-md-6 col-lg-3">
                 <div class="process-card">
                     <div class="process-number">
                         01
                     </div>
 
-                    <h5>Water Inlet</h5>
-                    <p>
-                        Water enters the UV treatment unit
-                        after the required upstream filtration
-                        or pre-treatment.
-                    </p>
+                    <h5>Water Pre-Treatment</h5>
+                    <p>Water is suitably filtered to reduce suspended particles and improve UV transmission.</p>
                 </div>
             </div>
 
             <!-- STEP 2 -->
-            <div class="col-lg-3 col-md-6">
+            <div class="col-md-6 col-lg-3">
                 <div class="process-card">
                     <div class="process-number">
                         02
                     </div>
 
                     <h5>UV Exposure</h5>
-                    <p>
-                        Water flows through the treatment
-                        chamber and is exposed to ultraviolet
-                        light from the UV lamp.
-                    </p>
+                    <p>Water passes through the UV reactor chamber and is exposed to UV-C radiation.</p>
                 </div>
             </div>
 
             <!-- STEP 3 -->
-            <div class="col-lg-3 col-md-6">
+            <div class="col-md-6 col-lg-3">
                 <div class="process-card">
                     <div class="process-number">
                         03
                     </div>
 
-                    <h5>Microbial Inactivation</h5>
+                    <h5>Microorganism Inactivation</h5>
                     <p>
-                        UV light damages the genetic material
-                        of susceptible microorganisms,
-                        preventing their replication.
+                        UV-C radiation damages the
+                        genetic material of susceptible
+                        microorganisms, preventing
+                        their replication.
                     </p>
                 </div>
             </div>
 
             <!-- STEP 4 -->
-            <div class="col-lg-3 col-md-6">
+            <div class="col-md-6 col-lg-3">
                 <div class="process-card">
                     <div class="process-number">
                         04
                     </div>
 
-                    <h5>Treated Water Outlet</h5>
+                    <h5>Treated Water</h5>
+                    <p>Disinfected water moves to the next treatment stage or point of use.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- UV SYSTEM REQUIREMENTS -->
+<section class="section-space">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="section-label">SYSTEM SELECTION</span>
+
+                <h2 class="section-title">Selecting the Right UV Disinfection System</h2>
+                <p class="section-text">
+                    Proper UV system selection is
+                    important for achieving the required
+                    disinfection performance. The system
+                    should be designed based on the
+                    actual water characteristics and
+                    operating requirements.
+                </p>
+
+                <ul class="requirement-list mt-4">
+                    <li><i class="bi bi-check-circle-fill"></i><span>Required water flow rate</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Water quality and UV transmittance</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Required UV disinfection dose</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Operating pressure and temperature</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Installation and piping requirements</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>UV lamp and quartz sleeve maintenance</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Monitoring and control requirements</span></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <i class="bi bi-clipboard-check"></i>
+                    </div>
+
+                    <h4>Customized UV System Design</h4>
                     <p>
-                        Treated water leaves the UV chamber
-                        for the next stage or intended
-                        application.
+                        Sandor Tescon Aqua considers
+                        application requirements, water
+                        quality, flow rate and installation
+                        conditions when identifying a
+                        suitable UV treatment configuration.
                     </p>
                 </div>
             </div>
@@ -791,129 +1269,22 @@
     </div>
 </section>
 
-<!-- UV SYSTEM APPLICATIONS -->
-<section class="py-5 bg-light">
-    <div class="container py-4">
-        <div class="row align-items-center g-5">
-
-            <!-- LEFT CONTENT -->
-            <div class="col-lg-6">
-                <span class="section-label">APPLICATIONS</span>
-
-                <h2>Where UV Systems<span>Are Used</span></h2>
-                <p>
-                    UV water disinfection technology can be
-                    integrated into different water treatment
-                    applications. System selection depends on
-                    the required flow rate, water quality,
-                    and disinfection objectives.
-                </p>
-            </div>
-
-            <!-- RIGHT APPLICATION CARDS -->
-            <div class="col-lg-6">
-                <div class="row g-3">
-
-                    <!-- DRINKING WATER -->
-                    <div class="col-md-6">
-                        <div class="application-item">
-                            <i class="bi bi-cup-straw"></i>
-                            <h5>Drinking Water</h5>
-                            <p>UV disinfection for drinking water treatment applications.</p>
-                        </div>
-                    </div>
-
-                    <!-- INDUSTRIES -->
-                    <div class="col-md-6">
-                        <div class="application-item">
-                            <i class="bi bi-building"></i>
-                            <h5>Industries</h5>
-                            <p>UV treatment for industrial process water applications.</p>
-                        </div>
-                    </div>
-
-                    <!-- HOSPITALS -->
-                    <div class="col-md-6">
-                        <div class="application-item">
-                            <i class="bi bi-hospital"></i>
-                            <h5>Hospitals</h5>
-                            <p>Water disinfection solutions for healthcare facilities.</p>
-                        </div>
-                    </div>
-
-                    <!-- FOOD AND BEVERAGE -->
-                    <div class="col-md-6">
-                        <div class="application-item">
-                            <i class="bi bi-cup-hot"></i>
-                            <h5>Food & Beverage</h5>
-                            <p>UV disinfection for suitable food and beverage water treatment processes.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- UV SYSTEM FEATURES -->
-<section class="py-5">
-    <div class="container py-4">
-        <div class="text-center mb-5">
-            <span class="section-label">SYSTEM BENEFITS</span>
-            <h2>Key Features of<span>UV Water Treatment</span></h2>
-        </div>
-
-        <div class="row g-4">
-            <div class="col-lg-4 col-md-6">
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <i class="bi bi-shield-check"></i>
-                    </div>
-
-                    <h4>Microbial Disinfection</h4>
-                    <p>UV light inactivates susceptible microorganisms when the requiredtreatment conditions are achieved.</p>
-                </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6">
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <i class="bi bi-droplet"></i>
-                    </div>
-
-                    <h4>Physical Treatment Process</h4>
-                    <p>UV disinfection uses ultraviolet light and does not depend on adding a chemical disinfectant to the water.</p>
-                </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6">
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <i class="bi bi-gear"></i>
-                    </div>
-
-                    <h4>System Integration</h4>
-                    <p>UV equipment can be incorporated into suitable commercial and industrial water treatment systems.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- CALL TO ACTION -->
-<section class="product-cta py-5">
+<!-- CTA -->
+<section class="section-space">
     <div class="container">
-        <div class="text-center">
-            <span class="section-label">NEED A UV DISINFECTION SYSTEM?</span>
-            
-            <h2>Find the Right UV System for Your<span>Water Treatment Requirement</span></h2>
+        <div class="water-cta">
+
+            <h2>Looking for a Reliable UV System?</h2>
             <p>
-                Share your water source, flow rate,
-                application, and treatment requirements
-                with our team. We can help you identify
-                a suitable UV system configuration.
+                Share your water treatment application,
+                required flow rate, water quality and
+                project requirements with us. Our team
+                can help identify a suitable UV
+                disinfection solution for your
+                application.
             </p>
-            <a href="/contact.html" class="btn btn-primary quote-btn">Contact US<i class="bi bi-arrow-right ms-2"></i></a>
+
+            <a href="../contact.html" class="btn btn-light">Discuss Your Requirement<i class="bi bi-arrow-right ms-2"></i></a>
         </div>
     </div>
 </section>
@@ -924,7 +1295,7 @@
 <!-- BOOTSTRAP JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- COMMON NAVBAR AND FOOTER -->
+<!-- Common Navbar and Footer -->
 <script src="/Assets/JS/include.js"></script>
 
 </body>
