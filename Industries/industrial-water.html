@@ -38,7 +38,7 @@
         background:#ffffff;
     }
 
-    h1,h2,h3,h4,h5{
+    h1, h2, h3, h4, h5{
         font-family:"Poppins", sans-serif;
     }
 
@@ -47,7 +47,7 @@
         line-height:1.8;
     }
 
-    /* HERO */
+    /* HERO SECTION */
     .industrial-hero{
         position:relative;
         min-height:560px;
@@ -57,14 +57,13 @@
         background:
             linear-gradient(
                 110deg,
-                rgba(3, 35, 55, 0.96),
-                rgba(4, 78, 100, 0.86),
-                rgba(0, 150, 170, 0.60)
-            ),
-            url("Assets/Images/industrial-water.jpg")
-            center / cover no-repeat;
+                rgba(3, 35, 55, 0.98),
+                rgba(4, 78, 100, 0.94),
+                rgba(0, 150, 170, 0.88)
+            );
     }
 
+    /* DECORATIVE CIRCLE */
     .industrial-hero::before{
         content:"";
         position:absolute;
@@ -88,16 +87,96 @@
         background:rgba(0, 196, 255, 0.10);
     }
 
+    /* CONTAINER */
     .industrial-hero .container{
         position:relative;
         z-index:2;
     }
 
-    .industrial-hero-content{
-        max-width:800px;
-        padding:80px 0;
+    /* ROW */
+    .industrial-hero .row{
+        display:flex;
+        align-items:center;
     }
 
+    /* LEFT CONTENT */
+    .industrial-hero-content{
+        width:100%;
+        max-width:100%;
+        padding:80px 25px 80px 0;
+    }
+
+    .industrial-hero-content h1{
+        color:#ffffff;
+        font-size:clamp(34px, 4vw, 52px);
+        font-weight:700;
+        line-height:1.2;
+    }
+
+    .industrial-hero-content h1 span{
+        display:block;
+        color:#50dce8;
+    }
+
+    .industrial-hero-content p{
+        color:#d7e9ee;
+        font-size:16px;
+        line-height:1.8;
+    }
+
+    /* RIGHT IMAGE */
+    .page-hero-image{
+        width:100%;
+        display:flex;
+        justify-content:flex-end;
+        align-items:center;
+    }
+
+    .page-hero-image img{
+        width:100%;
+        max-width:600px;
+        height:460px;
+        object-fit:cover;
+        border-radius:20px;
+        border:3px solid rgba(255,255,255,0.15);
+        box-shadow:0 20px 50px rgba(0,0,0,0.25);
+    }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width:991px){
+
+        .industrial-hero{
+            padding:50px 0;
+        }
+
+        .industrial-hero-content{
+            padding:20px 0 30px;
+        }
+
+        .page-hero-image{
+            justify-content:center;
+        }
+
+        .page-hero-image img{
+            max-width:100%;
+            height:350px;
+        }
+
+    }
+
+    @media (max-width:576px){
+
+        .industrial-hero-content h1{
+            font-size:32px;
+        }
+
+        .page-hero-image img{
+            height:280px;
+        }
+    
+    }
+
+    /*Solution Cards*/
     .solution-label{
         display:inline-flex;
         align-items:center;
@@ -182,7 +261,6 @@
     }
 
     /* COMMON SECTIONS */
-
     .section-space{
         padding:90px 0;
     }
@@ -653,20 +731,42 @@
 <!-- HERO SECTION -->
 <section class="industrial-hero">
     <div class="container">
-        <div class="industrial-hero-content">
-            <span class="solution-label"><i class="bi bi-droplet-half"></i>INDUSTRIAL WATER SOLUTIONS</span>
+        <div class="row align-items-center">
 
-            <h1>Industrial Water<span>Treatment Solutions</span></h1>
-            <p>
-                Reliable and customized industrial water treatment
-                systems designed to support process water quality,
-                operational requirements and responsible water
-                management across industries.
-            </p>
+            <!-- LEFT SIDE CONTENT -->
+            <div class="col-lg-7">
+                <div class="industrial-hero-content">
+                    <span class="solution-label"><i class="bi bi-droplet-half"></i>INDUSTRIAL WATER SOLUTIONS</span>
 
-            <div class="hero-buttons">
-                <a href="contact.html" class="hero-btn-primary">Discuss Your Requirement<i class="bi bi-arrow-right"></i></a>
-                <a href="#technologies" class="hero-btn-outline">Explore Technologies</a>
+                    <h1>Industrial Water<span>Treatment Solutions</span></h1>
+                    <p>
+                        Reliable and customized industrial water treatment
+                        systems designed to support process water quality,
+                        operational requirements and responsible water
+                        management across industries.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="contact.html" class="hero-btn-primary">
+                            Discuss Your Requirement
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#technologies" class="hero-btn-outline">
+                            Explore Technologies
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE IMAGE -->
+            <div class="col-lg-5">
+                <div class="page-hero-image">
+                    <img src="/Assets/Images/industrial-water.jpg"
+                         alt="Industrial Water Treatment Solutions"
+                         class="img-fluid"
+                         onerror="this.style.display='none';">
+                </div>
             </div>
         </div>
     </div>
@@ -755,291 +855,190 @@
     </div>
 </section>
 
-
 <!-- INDUSTRIAL APPLICATIONS -->
-
 <section class="section-space bg-light" id="applications">
-
     <div class="container">
-
         <div class="section-heading text-center">
+            <span class="section-label">INDUSTRIAL APPLICATIONS</span>
 
-            <span class="section-label">
-                INDUSTRIAL APPLICATIONS
-            </span>
-
-            <h2>
-                Water Treatment For
-                <span>Different Industries</span>
-            </h2>
-
+            <h2>Water Treatment For<span>Different Industries</span></h2>
             <p>
                 Customized water treatment systems for different
                 industrial processes and operational applications.
             </p>
-
         </div>
 
-
         <div class="row g-4 mt-4">
-
             <div class="col-lg-4 col-md-6">
-
                 <div class="application-card">
-
                     <div class="application-icon">
                         <i class="bi bi-capsule"></i>
                     </div>
 
                     <h4>Pharmaceutical Industry</h4>
-
                     <p>
                         Water treatment solutions for pharmaceutical
                         processes requiring carefully controlled
                         water quality.
                     </p>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-4 col-md-6">
-
                 <div class="application-card">
-
                     <div class="application-icon">
                         <i class="bi bi-cup-hot"></i>
                     </div>
 
                     <h4>Food & Beverage</h4>
-
                     <p>
                         Process water treatment and filtration
                         solutions for suitable food and beverage
                         production applications.
                     </p>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-4 col-md-6">
-
                 <div class="application-card">
-
                     <div class="application-icon">
                         <i class="bi bi-gear"></i>
                     </div>
 
                     <h4>Manufacturing Industry</h4>
-
                     <p>
                         Industrial water purification and treatment
                         systems for manufacturing and production
                         facilities.
                     </p>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-4 col-md-6">
-
                 <div class="application-card">
-
                     <div class="application-icon">
                         <i class="bi bi-moisture"></i>
                     </div>
 
                     <h4>Chemical Industry</h4>
-
                     <p>
                         Water treatment solutions for industrial
                         process requirements and appropriate
                         wastewater applications.
                     </p>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-4 col-md-6">
-
                 <div class="application-card">
-
                     <div class="application-icon">
                         <i class="bi bi-lightning-charge"></i>
                     </div>
 
                     <h4>Power Plants</h4>
-
                     <p>
                         Water treatment and filtration solutions
                         for suitable utility and industrial
                         water applications.
                     </p>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-4 col-md-6">
-
                 <div class="application-card">
-
                     <div class="application-icon">
                         <i class="bi bi-building-gear"></i>
                     </div>
 
                     <h4>Textile Industry</h4>
-
                     <p>
                         Process water treatment and wastewater
                         management solutions for textile
                         manufacturing facilities.
                     </p>
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 </section>
 
-
 <!-- INDUSTRIAL WATER CHALLENGES -->
-
 <section class="section-space">
-
     <div class="container">
-
         <div class="section-heading text-center">
+            <span class="section-label">INDUSTRIAL WATER CHALLENGES</span>
 
-            <span class="section-label">
-                INDUSTRIAL WATER CHALLENGES
-            </span>
-
-            <h2>
-                Addressing Your
-                <span>Water Treatment Needs</span>
-            </h2>
-
+            <h2>Addressing Your<span>Water Treatment Needs</span></h2>
             <p>
                 Industrial water sources and processes can
                 present different treatment challenges.
                 Appropriate treatment depends on water analysis
                 and application requirements.
             </p>
-
         </div>
 
-
         <div class="row g-4 mt-4">
-
             <div class="col-lg-6 col-md-6">
-
                 <div class="challenge-card">
-
                     <i class="bi bi-droplet-half"></i>
 
                     <div>
-
                         <h5>High Dissolved Solids</h5>
-
                         <p>
                             Treatment requirements for water
                             containing elevated dissolved salts
                             and minerals.
                         </p>
-
                     </div>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-6 col-md-6">
-
                 <div class="challenge-card">
-
                     <i class="bi bi-funnel"></i>
 
                     <div>
-
                         <h5>Suspended Particles</h5>
-
                         <p>
                             Filtration requirements for removing
                             suspended particles and improving
                             water clarity.
                         </p>
-
                     </div>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-6 col-md-6">
-
                 <div class="challenge-card">
-
                     <i class="bi bi-recycle"></i>
 
                     <div>
-
                         <h5>Industrial Wastewater</h5>
-
                         <p>
                             Treatment requirements for wastewater
                             generated during industrial processes.
                         </p>
-
                     </div>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-6 col-md-6">
-
                 <div class="challenge-card">
-
                     <i class="bi bi-arrow-repeat"></i>
 
                     <div>
-
                         <h5>Water Reuse</h5>
-
                         <p>
                             Opportunities to reuse appropriately
                             treated water for suitable
                             non-potable applications.
                         </p>
-
                     </div>
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 </section>
-
 
 <!-- TREATMENT TECHNOLOGIES -->
 <section class="section-space bg-light" id="technologies">

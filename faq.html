@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="Assets/CSS/style.css">
     
     <style>
+
     /* GLOBAL */
     *{
         box-sizing:border-box;
@@ -254,7 +255,7 @@
             rgba(0,142,168,.12);
     }
 
-    .faq-question .question-left{
+    .faq-questio n .question-left{
         display:flex;
         align-items:center;
         gap:15px;
@@ -418,7 +419,7 @@
         left:-150px;
         bottom:-190px;
         border-radius:50%;
-        background: rgba(0,220,255,.08);
+        background:rgba(0,220,255,.08);
     }
 
     .faq-cta .container{
@@ -470,7 +471,6 @@
         transform:translateY(-4px);
     }
 
-    
     /* RESPONSIVE */
     @media (max-width:1199px){
 
@@ -600,43 +600,42 @@
 
     }
 
-@media (max-width:575px){
+    @media (max-width:575px){
 
-    .top-bar{
-        padding:8px 0;
+        .top-bar{
+            padding:8px 0;
+            font-size:11px;
+        }
 
-        font-size:11px;
+        .top-bar .d-flex{
+            gap:10px;
+        }
+
+        .main-navbar .logo{
+            width:145px;
+        }
+
+        .faq-hero h1{
+            font-size:38px;
+        }
+
+        section h2{
+            font-size:27px;
+        }
+
+        .faq-question{
+            font-size:14px;
+        }
+
+        .faq-question .question-left{
+            align-items:flex-start;
+        }
+
+        .faq-answer .answer-content{
+            padding:18px;
+        }
+
     }
-
-    .top-bar .d-flex{
-        gap:10px;
-    }
-
-    .main-navbar .logo{
-        width:145px;
-    }
-
-    .faq-hero h1{
-        font-size:38px;
-    }
-
-    section h2{
-        font-size:27px;
-    }
-
-    .faq-question{
-        font-size:14px;
-    }
-
-    .faq-question .question-left{
-        align-items:flex-start;
-    }
-
-    .faq-answer .answer-content{
-        padding:18px;
-    }
-
-}
 
     </style>
 </head>

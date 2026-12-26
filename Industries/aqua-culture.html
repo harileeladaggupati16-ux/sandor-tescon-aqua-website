@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -46,8 +47,16 @@
         display:flex;
         align-items:center;
         overflow:hidden;
-        background:linear-gradient(110deg, #032a3b, #007f9b);
+        background:
+            linear-gradient(
+                110deg,
+                rgba(3,42,59,0.96),
+                rgba(5,168,205,0.86)
+            ),
+            url("/Assets/Images/aquaculture.jpg")
+            center / cover no-repeat;
     }
+    
 
     .page-hero::before{
         content:"";
@@ -557,6 +566,7 @@
                         suitable water quality and aquatic
                         production environments.
                     </p>
+                    
                     <div class="hero-buttons">
                         <a href="../contact.html" class="hero-btn-primary">Discuss Your Requirement<i class="bi bi-arrow-right"></i></a>
                         <a href="#applications" class="hero-btn-outline">Explore Applications</a>
@@ -566,7 +576,7 @@
             
             <div class="col-lg-5">
                 <div class="page-hero-image">
-                    <img src="../Assets/Images/aquaculture.jpg" alt="Aquaculture fish farming and water treatment facility" class="img-fluid" onerror="this.style.display='none';">
+                    <img src="/Assets/Images/aquaculture.jpg" alt="Aquaculture fish farming and water treatment facility" class="img-fluid" onerror="this.style.display='none';">
                 </div>
             </div>
         </div>
@@ -702,6 +712,7 @@
                     </div>
                     
                     <h4>Water Filtration</h4>
+          
                     <p>
                         Filtration solutions designed to reduce
                         suspended solids and other contaminants
@@ -715,6 +726,7 @@
                     <div class="application-icon">
                         <i class="bi bi-shield-check"></i>
                     </div>
+          
                     <h4>Water Disinfection</h4>
                     <p>
                         Suitable UV and ozone-based disinfection
