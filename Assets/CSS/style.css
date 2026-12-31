@@ -248,11 +248,42 @@ a{
     font-size:17px;
 }
 
+.about-image{
+    width:100%;
+    text-align:center;
+    overflow:hidden;
+    border-radius:25px;
+}
+
 .about-image img{
     width:100%;
-    height:500px;
-    object-fit:cover;
+    max-width:650px;
+    height:520px;
+    object-position:center;
     border-radius:25px;
+    display:block;
+    margin:auto;
+    box-shadow:0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Tablet */
+@media (max-width:991px){
+    
+    .about-image img{
+        height:420px;
+        max-width:550px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width:576px){
+    
+    .about-image img{
+        height:300px;
+        border-radius:18px;
+    }
+
 }
 
 /* RESPONSIVE */
@@ -464,7 +495,6 @@ a{
 
 }
 
-
 /* INDUSTRIES SECTION */
 .industries-section{
     background:#f6fafb;
@@ -553,6 +583,189 @@ a{
 
     .industry-overlay h3{
         font-size:16px;
+    }
+
+}
+
+/* OUR CLIENTS SECTION */
+.clients-section{
+    background:#f7fbfc;
+    padding:90px 0;
+    overflow:hidden;
+}
+
+.clients-section .section-heading{
+    max-width:850px;
+    margin:0 auto 55px;
+}
+
+.clients-section .section-heading h2{
+    font-size:clamp(28px, 4vw, 42px);
+    font-weight:800;
+    color:#063b52;
+    margin:15px 0;
+}
+
+.clients-section .section-heading h2 span{
+    color:#008ba3;
+}
+
+.clients-section .section-heading p{
+    color:#647783;
+    font-size:16px;
+    line-height:1.8;
+}
+
+/* MARQUEE */
+.client-marquee{
+    display:flex;
+    width:100%;
+    overflow:hidden;
+    margin:25px 0;
+    position:relative;
+
+    -webkit-mask-image:linear-gradient(
+        to right,
+        transparent,
+        black 8%,
+        black 92%,
+        transparent
+    );
+
+    mask-image:linear-gradient(
+        to right,
+        transparent,
+        black 8%,
+        black 92%,
+        transparent
+    );
+}
+
+.client-track{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    width:max-content;
+    flex-shrink:0;
+    animation:clientScroll 35s linear infinite;
+}
+
+.client-marquee.reverse .client-track{
+    animation-name:clientScrollReverse;
+    animation-duration:40s;
+}
+
+/* CLIENT LOGO CARD */
+.client-card{
+    width:240px;
+    height:170px;
+    background:#ffffff;
+    border:1px solid #e7eeee;
+    border-radius:16px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:22px;
+    flex-shrink:0;
+    box-shadow:0 8px 25px rgba(6, 59, 82, 0.07);
+    transition:all 0.35s ease;
+}
+
+.client-card img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    transition:transform 0.35s ease;
+}
+
+.client-card:hover{
+    transform:translateY(-7px);
+    border-color:#7dbb65;
+    box-shadow:0 15px 30px rgba(6, 59, 82, 0.13);
+}
+
+.client-card:hover img{
+    transform:scale(1.08);
+}
+
+/* ANIMATION */
+@keyframes clientScroll{
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+@keyframes clientScrollReverse{
+    from{
+        transform:translateX(-50%);
+    }
+
+    to{
+        transform:translateX(0);
+    }
+}
+
+/* PAUSE ON HOVER */
+.client-marquee:hover .client-track{
+    animation-play-state:paused;
+}
+
+/* BOTTOM CONTENT */
+.clients-bottom{
+    margin-top:55px;
+}
+
+.clients-bottom h3{
+    color:#063b52;
+    font-size:23px;
+    font-weight:700;
+}
+
+.clients-bottom p{
+    color:#71818a;
+    margin-top:10px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width:768px){
+
+    .clients-section{
+        padding:65px 0;
+    }
+
+    .clients-section .section-heading{
+        margin-bottom:35px;
+    }
+
+    .client-card{
+        width:145px;
+        height:110px;
+        padding:17px;
+    }
+
+    .client-track{
+        gap:18px;
+        animation-duration:28s;
+    }
+
+    .client-marquee.reverse .client-track{
+        animation-duration:32s;
+    }
+
+    .clients-bottom h3{
+        font-size:19px;
+    }
+
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce){
+    .client-track{
+        animation:none;
     }
 
 }
@@ -663,7 +876,6 @@ a{
     }
 
 }
-
 
 /* WHY US */
 .why-us-section{
@@ -836,7 +1048,7 @@ a{
 
     .faq-wrapper .accordion-button{
         padding:18px;
-        font-size: 15px;
+        font-size:15px;
     }
 
     .faq-wrapper .accordion-body{
@@ -1265,4 +1477,3 @@ a{
     }
 
 }
-
